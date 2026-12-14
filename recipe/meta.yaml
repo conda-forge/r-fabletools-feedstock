@@ -3,7 +3,7 @@
 
 package:
   name: r-fabletools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e96c553879d3bb214d735d4b934047639f710423c65ef3d8a1f027107c45610d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
